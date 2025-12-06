@@ -1,0 +1,58 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info
+dist
+build
+eggs
+parts
+var
+sdist
+develop-eggs
+.installed.cfg
+lib
+lib64
+venv
+.venv
+env
+.env.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.docker
+
+# Tests
+.pytest_cache
+.coverage
+htmlcov
+.tox
+
+# Database
+*.sqlite3
+db.sqlite3
+
+# Static files (se generan en el contenedor)
+staticfiles
+
+# Otros
+*.log
+*.pot
+.DS_Store
+Thumbs.db
+
